@@ -6,4 +6,4 @@ bin/xmlParser.bin:
 	@echo "This only works on Linux so there is no .exe binary. See comments in source code"
 	@echo "You can run it in Linux with \"./bin/xmlParser.bin 'filepath'\" "
 clean:
-	rm bin/xmlParser.cpp
+	rm bin/xmlParser.bin
