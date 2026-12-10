@@ -20,5 +20,6 @@ int main(int argc, char* argv[]){
     //all three of these commands are installed by default on the Red Hat E2 instance (and on most Linux Distros)
     string commandStr = "cat " + fn + " | grep 'title' | awk -F '<title>' '{print $2}' | awk -F '</title>' '{print $1}'";
     system(commandStr.c_str());
+    cout << "new feature" << endl;
 
 }
